@@ -1,0 +1,27 @@
+.search_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  margin: 20px 0;
+}
+.search_field {
+  padding: 8px;
+  border: 1px solid #3333;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  width: 100%;
+}
+.search_icon {
+  cursor: pointer;
+  background-color: #5232f0;
+  padding: 8px;
+  outline: none;
+  color: #fdfdfd;
+  font-size: 1rem;
+  border: 1px solid #3333;
+  border-radius: 0 8px 8px 0;
+}
+.search_icon:hover {
+  background-color: #342099;
+}
